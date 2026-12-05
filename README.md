@@ -107,3 +107,7 @@ The interceptor has no protected business routes configured in this template. Wh
 ## Tests
 
 Run `dotnet test SuperApp.sln` from the repository root. Integration tests use Docker and disposable PostgreSQL containers. From `src/Presentation/SuperApp.Web`, run `npm ci`, `npm run build`, and `npm test -- --watch=false --browsers=ChromeHeadless` with Chrome installed.
+
+## License
+
+This project is licensed under the GNU General Public License, version 3 only (GPL-3.0-only). See [LICENSE](LICENSE) for the full text.
